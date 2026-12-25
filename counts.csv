@@ -1,0 +1,5 @@
+panel,cases,original_correct,restored_correct,ridge_correct,ridge_rechecks
+AgRob held-out,96,94,94,95,20
+Laboro,164,157,158,157,104
+"Egypt market, both panels",773,699,699,699,0
+OpenField-BD,760,728,723,723,708
